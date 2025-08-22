@@ -1,0 +1,147 @@
+Contract Lifecycle Management App - Complete Development Prompt
+Project Overview
+Create a modern, full-featured Contract Lifecycle Management (CLM) application similar to Juro, PandaDoc, or DocuSign CLM. This should be a comprehensive web application that handles the entire contract lifecycle from creation to renewal.
+Core Features Required
+1. Contract Creation & Templates
+
+Template Library: Pre-built contract templates (NDAs, service agreements, employment contracts, etc.)
+Smart Template Builder: Drag-and-drop interface for creating custom templates
+Dynamic Fields: Conditional logic, auto-populate fields, calculated fields
+Rich Text Editor: Full formatting capabilities with legal clause suggestions
+Version Control: Track template versions and changes
+
+2. Contract Authoring & Collaboration
+
+Real-time Collaboration: Multiple users can edit simultaneously (like Google Docs)
+Comment System: Threaded comments, mentions, and resolution tracking
+Redline/Track Changes: Visual change tracking and approval workflows
+Clause Library: Searchable repository of approved legal clauses
+AI-Powered Suggestions: Smart clause recommendations and risk analysis
+
+3. Approval Workflows
+
+Custom Approval Chains: Define multi-step approval processes
+Parallel & Sequential Approvals: Support both approval types
+Automated Routing: Route contracts based on value, type, or department
+Approval History: Complete audit trail of all approvals
+Delegation: Temporary approval delegation capabilities
+
+4. E-Signature Integration
+
+Native E-Signature: Built-in electronic signature functionality
+Multi-party Signing: Support for multiple signatories
+Signing Order: Define sequence of signature collection
+Authentication: Email verification, SMS codes, ID verification
+Legal Compliance: Ensure signatures meet legal standards
+
+5. Contract Repository & Search
+
+Centralized Repository: Secure storage for all contracts
+Advanced Search: Full-text search, metadata filtering, date ranges
+Tagging System: Custom tags and categories
+Folder Structure: Hierarchical organization
+Quick Access: Recently viewed, favorites, shared with me
+
+6. Lifecycle Management
+
+Contract Calendar: Visual timeline of key dates and milestones
+Automated Alerts: Renewal reminders, expiration notices, milestone alerts
+Renewal Management: Automated renewal processes and negotiations
+Amendment Tracking: Version control for contract modifications
+Termination Management: Proper contract closure procedures
+
+7. Analytics & Reporting
+
+Contract Dashboard: KPIs, metrics, and performance indicators
+Cycle Time Analysis: Track time from creation to signature
+Value Analytics: Contract values, savings, revenue impact
+Compliance Reports: Regulatory and internal compliance tracking
+Custom Reports: Build reports with filters and visualizations
+
+8. Integration Capabilities
+
+CRM Integration: Sync with Salesforce, HubSpot, etc.
+ERP Integration: Connect with financial systems
+Document Storage: Integration with Google Drive, OneDrive, Dropbox
+API Access: RESTful APIs for custom integrations
+Webhooks: Real-time event notifications
+
+Technical Requirements
+Frontend Technology Stack
+
+Framework: React.js with TypeScript for type safety
+Styling: Tailwind CSS for modern, responsive design
+State Management: Redux Toolkit or Zustand
+Rich Text Editor: Quill.js or Slate.js for document editing
+PDF Handling: PDF-lib or react-pdf for document manipulation
+Charts: Chart.js or Recharts for analytics
+Date Handling: Date-fns for date manipulation
+
+Backend Technology Stack
+
+Runtime: Node.js with Express.js
+Database: PostgreSQL with Prisma ORM
+Authentication: JWT with refresh tokens
+File Storage: AWS S3 or similar cloud storage
+Email Service: SendGrid or Nodemailer for notifications
+Document Processing: PDF generation with Puppeteer
+Search: Elasticsearch or PostgreSQL full-text search
+
+Security & Compliance
+
+Data Encryption: End-to-end encryption for sensitive documents
+Access Control: Role-based permissions (RBAC)
+Audit Logging: Comprehensive activity logging
+GDPR Compliance: Data privacy and right to deletion
+SOC 2 Considerations: Security controls and monitoring
+
+Database Schema Design
+Core Entities
+sqlUsers (id, email, name, role, department, created_at, updated_at)
+Organizations (id, name, settings, subscription_plan)
+Templates (id, name, category, content, variables, created_by)
+Contracts (id, title, template_id, status, value, start_date, end_date)
+Workflows (id, contract_id, step, assignee, status, completed_at)
+Signatures (id, contract_id, signer_email, signed_at, signature_data)
+Comments (id, contract_id, user_id, content, position, created_at)
+Notifications (id, user_id, type, data, read_at)
+User Interface Design
+Design Principles
+
+Clean & Modern: Minimal design with focus on usability
+Mobile Responsive: Works perfectly on all device sizes
+Accessibility: WCAG 2.1 AA compliance
+Dark/Light Mode: User preference support
+Consistent UI: Design system with reusable components
+
+Key Pages/Views
+
+Dashboard: Overview of contracts, tasks, and metrics
+Contract List: Searchable, filterable list with bulk actions
+Contract Editor: Full-featured document editing interface
+Template Builder: Visual template creation tool
+Approval Center: Pending approvals and workflow status
+Analytics: Charts, reports, and insights
+Settings: User preferences and organization configuration
+
+Advanced Features to Include
+AI-Powered Capabilities
+
+Contract Analysis: Identify risks, missing clauses, unusual terms
+Smart Suggestions: Recommend improvements and alternatives
+Data Extraction: Automatically extract key terms and dates
+Language Optimization: Suggest clearer, more precise language
+
+Workflow Automation
+
+Trigger-Based Actions: Automatic actions based on events
+Integration Workflows: Connect with external systems
+Scheduled Tasks: Automated recurring processes
+Conditional Logic: Complex business rule processing
+
+Advanced Security
+
+Two-Factor Authentication: Enhanced login security
+IP Whitelisting: Restrict access by location
+Document Watermarking: Prevent unauthorized sharing
+Blockchain Verification: Immutable contract integrity
